@@ -269,6 +269,7 @@ class LB1World(World):
             "HushUnlockCondition": self.options.hush_purchase_requirements.value,
             "RasUnlockCondition": self.options.ras_purchase_requirements.value,
             "SimpleEpisodeCharacters": self.options.simple_episode_characters.value,
+            "APWorldVersion": 103,
         }
 
     def choose_starting_levels(self):
